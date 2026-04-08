@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savore Resto</title>
+
+  <!-- 🔒 KEAMANAN -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+
+  <!-- ⚡ OPTIMASI -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+
+  <style>
+    body { font-family: Arial; margin: 0; background: #fafafa; }
+
+    nav { background:#333; text-align:center; padding:10px;}
+    nav a { color:white; margin:10px; text-decoration:none;}
+
+    section { padding:20px;}
+
+    .menu-container {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .menu-card {
+      background:white;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      text-align:center;
+      overflow:hidden;
+    }
+
+    .menu-card img {
+      width:100%;
+      height:150px;
+      object-fit:cover;
+    }
+
+    footer { background:#333; color:white; text-align:center; padding:10px; }
+
+    button {
+      background:#25D366;
+      color:white;
+      border:none;
+      padding:10px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    #analytics, #faq, #sosial {
+      background:#fff;
+      border-radius:10px;
+      margin:20px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.1);
+      padding:20px;
+    }
+
+    #faq textarea {
+      width:100%;
+      height:80px;
+    }
+
+    #sosial a {
+      text-decoration:none;
+      color:#e63946;
+      font-weight:bold;
+    }
+
+    #sosial a:hover {
+      color:#ff7e5f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header style="background: linear-gradient(135deg,#ff7e5f,#feb47b); color:white; padding:60px; text-align:center;">
+  <h1>🍽️ Savore Resto</h1>
+  <p>Nikmati hidangan terbaik dengan rasa istimewa setiap hari</p>
+  <a href="#menu"><button>Lihat Menu</button></a>
+</header>
+
+<nav>
+  <a href="#menu">Menu</a>
+  <a href="#admin">Admin</a>
+  <a href="#review">Review</a>
+  <a href="#contact">Kontak</a>
+</nav>
+
+<section id="home">
+  <h2>Selamat Datang!</h2>
+  <p>Selamat datang di Savore Resto, tempat terbaik untuk menikmati makanan lezat.</p>
+</section>
+
+<!-- SEARCH -->
+<section>
+  <h2>Pencarian Menu</h2>
+  <input type="text" id="searchInput" placeholder="Cari menu..." onkeyup="cariMenu()">
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2>Menu</h2>
+
+  <h3>Nasi Goreng</h3>
+  <div class="menu-container">
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1604908176997-4314c92d7f7b"><h3>Nasi Goreng</h3><p>Rp 15.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1512058564366-c9e3c6b1e1b7"><h3>Nasi Goreng Kampung</h3><p>Rp 17.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1604908812275-3b7b3c3c2f9b"><h3>Nasi Goreng Seafood</h3><p>Rp 20.000</p></div>
+  </div>
+
+  <h3>Mie</h3>
+  <div class="menu-container">
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b"><h3>Mie Ayam</h3><p>Rp 12.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1604908554025-2c7c6f8d9c2a"><h3>Mie Tek-Tek</h3><p>Rp 13.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1604908177522-402f3c7f3d9b"><h3>Mie Kuah Bakso</h3><p>Rp 14.000</p></div>
+  </div>
+
+  <h3>Minuman</h3>
+  <div class="menu-container">
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc"><h3>Es Teh</h3><p>Rp 5.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"><h3>Americano</h3><p>Rp 12.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1521305916504-4a1121188589"><h3>Latte</h3><p>Rp 15.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348"><h3>Mocha</h3><p>Rp 16.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1498804103079-a6351b050096"><h3>Hazelnut Latte</h3><p>Rp 17.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735"><h3>Taro Latte</h3><p>Rp 15.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888"><h3>Jus Alpukat</h3><p>Rp 12.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1625944192155-2c2f932a0b0b"><h3>Jus Sirsak</h3><p>Rp 11.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1576402187878-974f70c890a5"><h3>Jus Mangga</h3><p>Rp 11.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><h3>Es Jeruk</h3><p>Rp 7.000</p></div>
+  </div>
+
+  <h3>Dessert</h3>
+  <div class="menu-container">
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1606312619070-d48b4c652a52"><h3>Oreo Cupcake</h3><p>Rp 12.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187"><h3>Strawberry Cheesecake</h3><p>Rp 15.000</p></div>
+    <div class="menu-card"><img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7"><h3>Vanilla Cheesecake</h3><p>Rp 14.000</p></div>
+  </div>
+</section>
+
+<!-- ANALYTICS -->
+<section id="analytics">
+  <h2>Statistik Pengunjung</h2>
+  <p>Total Pengunjung: <span id="visitorCount">0</span></p>
+  <p>Terakhir Berkunjung: <span id="lastVisit">-</span></p>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <h2>FAQ & Kritik / Saran</h2>
+  <p><b>Q:</b> Bisa pesan online?<br><b>A:</b> Ya, via WhatsApp.</p>
+
+  <form onsubmit="kirimKritik(event)">
+    <input type="text" id="namaUser" placeholder="Nama" required><br><br>
+    <textarea id="pesanUser" placeholder="Kritik / Saran"></textarea><br><br>
+    <button type="submit">Kirim</button>
+  </form>
+  <p id="respon"></p>
+</section>
+
+<!-- MEDIA SOSIAL -->
+<section id="sosial">
+  <h2>Media Sosial</h2>
+  <p>Ikuti kami di:</p>
+  <a href="https://instagram.com" target="_blank">Instagram</a><br><br>
+  <a href="https://facebook.com" target="_blank">Facebook</a><br><br>
+  <a href="https://tiktok.com" target="_blank">TikTok</a>
+</section>
+
+<!-- ADMIN (TIDAK DIUBAH) -->
+<section id="admin">
+  <h2>Admin</h2>
+  <p>Nama Admin: Audrey Faith Prastowo</p>
+  <p>Email: audreyprastowo@gmail.com</p>
+  <p>WhatsApp: 081276397392</p>
+</section>
+
+<!-- KONTAK (TIDAK DIUBAH) -->
+<section id="contact">
+  <h2>Kontak</h2>
+  <p>Alamat: Jl. Gelatik No 31, KDA</p>
+  <p>HP: 081276397392</p>
+  <p>WhatsApp: 081276397392</p>
+  <p>Email: savoreresto@gmail.com</p>
+  <br>
+  <a href="https://wa.me/6281276397392" target="_blank">
+    <button>Chat WhatsApp Sekarang</button>
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Savore Resto</p>
+</footer>
+
+<script>
+function cariMenu(){
+  let input=document.getElementById("searchInput").value.toLowerCase();
+  let items=document.querySelectorAll(".menu-card");
+  items.forEach(i=>{
+    i.style.display=i.innerText.toLowerCase().includes(input)?"block":"none";
+  });
+}
+
+// ANALYTICS
+let count = localStorage.getItem("visitorCount") || 0;
+count++;
+localStorage.setItem("visitorCount", count);
+document.getElementById("visitorCount").innerText = count;
+
+let lastVisit = localStorage.getItem("lastVisit");
+if(lastVisit){
+  document.getElementById("lastVisit").innerText = lastVisit;
+}
+let now = new Date().toLocaleString();
+localStorage.setItem("lastVisit", now);
+
+// FORM KRITIK
+function kirimKritik(e){
+  e.preventDefault();
+  let nama=document.getElementById("namaUser").value;
+  document.getElementById("respon").innerText =
+    "Terima kasih "+nama+", masukan Anda diterima!";
+}
+</script>
+
+</body>
+</html>
